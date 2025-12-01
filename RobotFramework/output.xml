@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.1 (Python 3.12.3 on win32)" generated="2025-06-26T23:27:17.832641" rpa="false" schemaversion="5">
+<suite id="s1" name="Demo4" source="C:\Users\magrawal\PycharmProjects\RIDE\RIDE\RobotFramework\Demo4.robot">
+<test id="s1-t1" name="Invalid username" line="15">
+<kw name="Validate Unsuccessful Login">
+<kw name="open the browser with the Mortage payment url">
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:18.135573" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2025-06-26T23:27:18.134573" elapsed="6.286477"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:24.421050" level="INFO">Opening url 'https://rahulshettyacademy.com/loginpagePractise/'</msg>
+<arg>https://rahulshettyacademy.com/loginpagePractise/</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-06-26T23:27:24.421050" elapsed="1.636554"/>
+</kw>
+<status status="PASS" start="2025-06-26T23:27:18.134573" elapsed="7.923031"/>
+</kw>
+<kw name="Fill the login form">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:26.060078" level="INFO">Typing text 'magrawal' into text field 'id:username'.</msg>
+<arg>id:username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-06-26T23:27:26.060078" elapsed="0.179323"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:26.240400" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2025-06-26T23:27:26.290177" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-06-26T23:27:26.240400" elapsed="0.145403"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:26.385803" level="INFO">Clicking button 'signInBtn'.</msg>
+<arg>signInBtn</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-06-26T23:27:26.385803" elapsed="0.138483"/>
+</kw>
+<arg>${username}</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2025-06-26T23:27:26.058604" elapsed="0.465682"/>
+</kw>
+<kw name="wait until it checks and display error message">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Error_message_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-06-26T23:27:26.525284" elapsed="2.119456"/>
+</kw>
+<status status="PASS" start="2025-06-26T23:27:26.524286" elapsed="2.120454"/>
+</kw>
+<kw name="verify error message is correct">
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:28.679664" level="INFO">${result} = Incorrect username/password.</msg>
+<var>${result}</var>
+<arg>${Error_message_locator}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-06-26T23:27:28.645733" elapsed="0.033931"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>Incorrect username/password.</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-06-26T23:27:28.680670" elapsed="0.000000"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:28.681672" level="INFO">Verifying element 'css:.alert-danger' contains exact text 'Incorrect username/password.'.</msg>
+<arg>${Error_message_locator}</arg>
+<arg>Incorrect username/password.</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-06-26T23:27:28.680670" elapsed="0.024773"/>
+</kw>
+<status status="PASS" start="2025-06-26T23:27:28.645733" elapsed="0.059710"/>
+</kw>
+<arg>magrawal</arg>
+<arg>learning</arg>
+<status status="PASS" start="2025-06-26T23:27:18.133576" elapsed="10.572892"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-06-26T23:27:28.706468" elapsed="2.683583"/>
+</kw>
+<status status="PASS" start="2025-06-26T23:27:18.133576" elapsed="13.257821"/>
+</test>
+<test id="s1-t2" name="Invalid password" line="16">
+<kw name="Validate Unsuccessful Login">
+<kw name="open the browser with the Mortage payment url">
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:31.394940" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2025-06-26T23:27:31.394940" elapsed="5.446778"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:36.842727" level="INFO">Opening url 'https://rahulshettyacademy.com/loginpagePractise/'</msg>
+<arg>https://rahulshettyacademy.com/loginpagePractise/</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-06-26T23:27:36.841718" elapsed="1.472534"/>
+</kw>
+<status status="PASS" start="2025-06-26T23:27:31.393942" elapsed="6.920310"/>
+</kw>
+<kw name="Fill the login form">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:38.316782" level="INFO">Typing text 'rahulshettyacademy' into text field 'id:username'.</msg>
+<arg>id:username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-06-26T23:27:38.315766" elapsed="0.228784"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:38.546064" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2025-06-26T23:27:38.612123" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-06-26T23:27:38.546064" elapsed="0.143619"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:38.689683" level="INFO">Clicking button 'signInBtn'.</msg>
+<arg>signInBtn</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-06-26T23:27:38.689683" elapsed="0.134616"/>
+</kw>
+<arg>${username}</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2025-06-26T23:27:38.315766" elapsed="0.508533"/>
+</kw>
+<kw name="wait until it checks and display error message">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Error_message_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-06-26T23:27:38.824299" elapsed="2.103672"/>
+</kw>
+<status status="PASS" start="2025-06-26T23:27:38.824299" elapsed="2.103672"/>
+</kw>
+<kw name="verify error message is correct">
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:40.962427" level="INFO">${result} = Incorrect username/password.</msg>
+<var>${result}</var>
+<arg>${Error_message_locator}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-06-26T23:27:40.929960" elapsed="0.032467"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>Incorrect username/password.</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-06-26T23:27:40.962427" elapsed="0.001010"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:40.964428" level="INFO">Verifying element 'css:.alert-danger' contains exact text 'Incorrect username/password.'.</msg>
+<arg>${Error_message_locator}</arg>
+<arg>Incorrect username/password.</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-06-26T23:27:40.963437" elapsed="0.034082"/>
+</kw>
+<status status="PASS" start="2025-06-26T23:27:40.928961" elapsed="0.068558"/>
+</kw>
+<arg>rahulshettyacademy</arg>
+<arg>magrawal</arg>
+<status status="PASS" start="2025-06-26T23:27:31.393942" elapsed="9.603577"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-06-26T23:27:40.998522" elapsed="2.410014"/>
+</kw>
+<status status="PASS" start="2025-06-26T23:27:31.392938" elapsed="12.016497"/>
+</test>
+<test id="s1-t3" name="Special Character" line="17">
+<kw name="Validate Unsuccessful Login">
+<kw name="open the browser with the Mortage payment url">
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:43.413536" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2025-06-26T23:27:43.412539" elapsed="5.619180"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:49.032713" level="INFO">Opening url 'https://rahulshettyacademy.com/loginpagePractise/'</msg>
+<arg>https://rahulshettyacademy.com/loginpagePractise/</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-06-26T23:27:49.031719" elapsed="2.889469"/>
+</kw>
+<status status="PASS" start="2025-06-26T23:27:43.412539" elapsed="8.508649"/>
+</kw>
+<kw name="Fill the login form">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:51.923188" level="INFO">Typing text '@#%' into text field 'id:username'.</msg>
+<arg>id:username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-06-26T23:27:51.922188" elapsed="0.276353"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:52.200054" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2025-06-26T23:27:52.288853" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-06-26T23:27:52.200054" elapsed="0.190929"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:52.391986" level="INFO">Clicking button 'signInBtn'.</msg>
+<arg>signInBtn</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-06-26T23:27:52.391986" elapsed="0.206672"/>
+</kw>
+<arg>${username}</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2025-06-26T23:27:51.921188" elapsed="0.677470"/>
+</kw>
+<kw name="wait until it checks and display error message">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Error_message_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-06-26T23:27:52.599658" elapsed="2.394922"/>
+</kw>
+<status status="PASS" start="2025-06-26T23:27:52.598658" elapsed="2.395922"/>
+</kw>
+<kw name="verify error message is correct">
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:55.053743" level="INFO">${result} = Incorrect username/password.</msg>
+<var>${result}</var>
+<arg>${Error_message_locator}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-06-26T23:27:54.995580" elapsed="0.058163"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>Incorrect username/password.</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-06-26T23:27:55.053743" elapsed="0.001002"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-06-26T23:27:55.054745" level="INFO">Verifying element 'css:.alert-danger' contains exact text 'Incorrect username/password.'.</msg>
+<arg>${Error_message_locator}</arg>
+<arg>Incorrect username/password.</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-06-26T23:27:55.054745" elapsed="0.035678"/>
+</kw>
+<status status="PASS" start="2025-06-26T23:27:54.994580" elapsed="0.096842"/>
+</kw>
+<arg>@#%</arg>
+<arg>learning</arg>
+<status status="PASS" start="2025-06-26T23:27:43.411536" elapsed="11.679886"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-06-26T23:27:55.091422" elapsed="2.753005"/>
+</kw>
+<status status="PASS" start="2025-06-26T23:27:43.410432" elapsed="14.433995"/>
+</test>
+<doc>To verify Login form</doc>
+<status status="PASS" start="2025-06-26T23:27:17.834644" elapsed="40.015374"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="3" fail="0" skip="0" id="s1" name="Demo4">Demo4</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
